@@ -1,18 +1,6 @@
 {
     "confidence_history": [
         {
-            "timestamp": "2026-08-18T17:43:13.166617",
-            "symbol": "BTC/USDT",
-            "confidence": 0.28786604180932046,
-            "class": "SELL"
-        },
-        {
-            "timestamp": "2026-08-18T17:43:13.204645",
-            "symbol": "ETH/USDT",
-            "confidence": 0.2512041464447975,
-            "class": "SELL"
-        },
-        {
             "timestamp": "2026-08-18T18:02:39.213023",
             "symbol": "BTC/USDT",
             "confidence": 0.23394333720207214,
@@ -5999,6 +5987,18 @@
             "symbol": "ETH/USDT",
             "confidence": 0.2141994573175907,
             "class": "SELL"
+        },
+        {
+            "timestamp": "2026-12-20T01:52:39.835544",
+            "symbol": "BTC/USDT",
+            "confidence": 0.23002308662980797,
+            "class": "SELL"
+        },
+        {
+            "timestamp": "2026-12-20T01:52:39.862739",
+            "symbol": "ETH/USDT",
+            "confidence": 0.2436826378107071,
+            "class": "SELL"
         }
     ],
     "shadow_trades": [
@@ -6127,5 +6127,5 @@
     "win_rate_map": {},
     "temperature_suggested": 0.85,
     "drift_detected": false,
-    "last_updated": "2026-12-19T23:09:24.118743"
+    "last_updated": "2026-12-20T01:52:39.863255"
 }
